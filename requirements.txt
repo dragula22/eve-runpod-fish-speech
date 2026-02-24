@@ -1,0 +1,4 @@
+runpod
+torch
+torchaudio
+fish-speech
